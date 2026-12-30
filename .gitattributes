@@ -1,0 +1,3 @@
+# Fichiers où l'on ajoute des lignes en bas : deux ajouts simultanés se cumulent au lieu de créer un conflit.
+global/lecons.md merge=union
+notes/journal/*.md merge=union
